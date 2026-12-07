@@ -1,5 +1,4 @@
 def coke(amount):
-    x = True
     while True:
         if amount != 0 and amount > 0:
             print(f"Amount Due: {amount}")
