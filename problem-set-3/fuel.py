@@ -6,6 +6,7 @@ def verificador():
 
             x = int(fraction[0])
             y = int(fraction[2])
+
             z = x / y
         except ZeroDivisionError:
             fraction = input("Fraction: ").partition('/')
@@ -16,6 +17,7 @@ def verificador():
             z = x / y
         except ValueError:
             fraction = input("Fraction: ").partition('/')
+            
             x = int(fraction[0])
             y = int(fraction[2])
         else:
